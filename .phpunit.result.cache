@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"SharedKernel\\Tests\\Domain\\ValueObject\\UuidTest::testGenerateCreatesValidUuid":0.003,"SharedKernel\\Tests\\Domain\\ValueObject\\UuidTest::testEquality":0}}
